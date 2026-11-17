@@ -6,9 +6,12 @@ The options in `FusionFixRDR2.ini`, listed in the same order as the file.
 ## General
 
 - **`Enabled`** - Turns Fusion Fix RDR2 on or off.
-- **`SettingsMenu`** - Adds a Fusion Fix menu under Settings > General for changing options in-game.
 - **`Logging`** - Enables normal logging.
 - **`DebugLogging`** - Enables more detailed logging for troubleshooting.
+- **`Notification`** - Toggles an in-game notification.
+- **`SettingsMenu`** - Adds a Fusion Fix Settings menu allowing you to configure the entire mod in-game..
+- **`MenuKey`** - The key used to open the Fusion Fix Settings menu.
+- **`MenuModifier`** - Optional modifier key for opening the menu. Use none for no modifier.
 
 ## Startup
 
@@ -111,4 +114,8 @@ The options in `FusionFixRDR2.ini`, listed in the same order as the file.
 - **`DisableAmbientMusic`** - Disables music during free roam.
 - **`DisableCombatMusic`** - Disables combat music.
 - **`DisableWantedMusic`** - Disables music while wanted.
+
+## Diagnostics 
+
+- **`CrashDiagnostics`** - Optional crash detection logging. 
 
