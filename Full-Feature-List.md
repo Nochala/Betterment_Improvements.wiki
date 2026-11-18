@@ -21,7 +21,7 @@ The options in `FusionFixRDR2.ini`, listed in the same order as the file.
 
 ## Engine
 
-- **`YTDCrashFix`** - Addresses crashes related to YTD texture files.
+- **`TextureCrashFix`** - Addresses crashes related to texture files.
 - **`ExtendHeapLimits`** - Raises heap memory limits to help prevent allocation failures.
 - **`ExtendPackfileLimits`** - Raises the packfile limit to help prevent loading failures and crashes.
 - **`ExtendStreamingPools`** - Expands streaming pools to help avoid pool exhaustion.
