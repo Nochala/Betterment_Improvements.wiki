@@ -1,7 +1,7 @@
 
 # Features
 
-The options in `FusionFixRDR2.ini`, listed in the same order as the file.
+The options in `BettermentImprovements.ini`, listed in the same order as the file.
 
 ## General
 
