@@ -80,11 +80,12 @@ If you prefer another mod's implementation, simply disable the corresponding fea
 | [NoBlackBarsLite](https://www.nexusmods.com/reddeadredemption2/mods/10707) | `RemoveBlackBars` |
 | [RDR2 FOV - Widescreen Mod](https://www.nexusmods.com/reddeadredemption2/mods/25) | `CameraFOVOffset`, `RemoveBlackBars` *(Partial overlap)* |
 | [DLSSTweaks](https://github.com/emoose/DLSSTweaks) | `EnableDLSSAutoExposure` *(Partial overlap)* |
+| [Remove Camera Smoothing](https://www.nexusmods.com/reddeadredemption2/mods/6834) | `DisableCameraSmoothing` |
 | [Reduce Camera Shake](https://www.nexusmods.com/reddeadredemption2/mods/354) | `ReduceCameraShake` |
 | [Remove Screen Shaking](https://www.nexusmods.com/reddeadredemption2/mods/6262) | `ReduceCameraShake`, `ReduceCameraSway` *(Partial overlap)* |
 | [Pure Steady Aim and Camera](https://www.nexusmods.com/reddeadredemption2/mods/8582) | `ReduceCameraShake`, `DisableHeadBob` *(Partial overlap)* |
 | [Disable Color Correction](https://www.nexusmods.com/reddeadredemption2/mods/3489) | `DisableVignette` *(Partial overlap)* |
-| [Remove Screen Effects](https://www.nexusmods.com/reddeadredemption2/mods/1001) | `DisableDrunkFilter`, `DisableEagleEyeFilter`, `DisableDeadEyeFilter`, `DisableWeaponWheelFilter`, `ReduceCameraSway`, `ReduceCameraShake`, `RemoveBlackBars` *(Partial overlap)* |
+| [Remove Screen Effects](https://www.nexusmods.com/reddeadredemption2/mods/1001) | `DisableDrunkFilter`, `DisablePauseMenuFilter` `DisableEagleEyeFilter`, `DisableDeadEyeFilter`, `DisableWeaponWheelFilter`, `ReduceCameraSway`, `ReduceCameraShake`, `RemoveBlackBars` *(Partial overlap)* |
 
 ---
 
