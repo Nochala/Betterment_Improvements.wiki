@@ -84,7 +84,11 @@ The options in `BettermentImprovements.ini`, listed in the same order as the fil
 - **`DisableWeaponDegradation`** - Prevents weapons from wearing down over time.
 
 ## Visual
-
+- **`DisableVignette`** - Disables vignette from weather and timecycle modifiers.
+- **`DisableBloom`** - Disables bloom from visual settings, weather, and timecycle modifiers.
+- **`DisableCompositeDithering`** - Disables blue-noise dithering in the final composite. This may make color banding visible.
+- **`DisableChromaticAberration`** - Disables color fringing from weather and timecycle modifiers.
+___
 - **`RemoveBlackBars`** - Removes black bars during cutscenes and cinematics.
 - **`EnableDLSSAutoExposure`** - Enables automatic exposure with DLSS/DLAA to help reduce visual artifacts.
 - **`FixFullscreenTabOut`** - Restores fullscreen mode after switching back to the game.
@@ -103,6 +107,7 @@ The options in `BettermentImprovements.ini`, listed in the same order as the fil
 #### _Filters:_
 
 - **`DisableDrunkFilter`** - Removes the visual effects shown when drunk.
+- **`DisablePauseMenuFilter`** - Removes the visual effects shown when drunk.
 - **`DisableEagleEyeFilter`** - Removes the screen filter used during Eagle Eye.
 - **`DisableDeadEyeFilter`** - Removes the screen filter used during Dead Eye.
 - **`DisablePauseMenuFilter`** - Removes the pause menu screen filter.
