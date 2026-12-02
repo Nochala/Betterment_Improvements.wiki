@@ -12,6 +12,7 @@ The options in `BettermentImprovements.ini`, listed in the same order as the fil
 - **`SettingsMenu`** - Adds a Fusion Fix Settings menu allowing you to configure the entire mod in-game..
 - **`MenuKey`** - The key used to open the Fusion Fix Settings menu.
 - **`MenuModifier`** - Optional modifier key for opening the menu. Use none for no modifier.
+- **`MenuModifier`** - Optional modifier key for opening the menu. Use none for no modifier.
 
 ## Startup
 
