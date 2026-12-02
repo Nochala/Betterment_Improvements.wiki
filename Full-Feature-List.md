@@ -9,10 +9,11 @@ The options in `BettermentImprovements.ini`, listed in the same order as the fil
 - **`Logging`** - Enables normal logging.
 - **`DebugLogging`** - Enables more detailed logging for troubleshooting.
 - **`Notification`** - Toggles an in-game notification.
+- **`ScriptHookV2CrashFix `** - Disables ScriptHookRDR2 V2 broken settings known to cause crashes.
 - **`SettingsMenu`** - Adds a Fusion Fix Settings menu allowing you to configure the entire mod in-game..
 - **`MenuKey`** - The key used to open the Fusion Fix Settings menu.
-- **`MenuModifier`** - Optional modifier key for opening the menu. Use none for no modifier.
-- **`MenuModifier`** - Optional modifier key for opening the menu. Use none for no modifier.
+- **`FramerateCap`** - Toggles framerate limiting
+- **`FramerateLimit`** - Set the target frames per second when Framerate Cap is enabled.
 
 ## Startup
 
@@ -25,12 +26,19 @@ The options in `BettermentImprovements.ini`, listed in the same order as the fil
 - **`TextureCrashFix`** - Addresses crashes related to texture files.
 - **`ExtendHeapLimits`** - Raises heap memory limits to help prevent allocation failures.
 - **`ExtendPackfileLimits`** - Raises the packfile limit to help prevent loading failures and crashes.
+- **`ExtendWeaponLimits`** - Raises weapon, component, and weapon model archetype capacities.
 - **`ExtendStreamingPools`** - Expands streaming pools to help avoid pool exhaustion.
 - **`ExtendAssetPools`** - Increases asset pool limits to improve stability and reduce pop-in.
 - **`OptimizeStreamingMemory`** - Changes how streaming memory is allocated to reduce overhead and stuttering.
 - **`TextureStreamingStutterFix`** - Reduces stuttering during texture and asset loading.
 - **`ImproveTextureStreaming`** - Increases streaming read buffers to reduce asset loading delays.
 - **`ExtendPedMemoryLimits`** - Raises pedestrian memory limits to reduce NPC pop-in.
+- **`ImprovePopulationStreaming`** - Gives Story Mode population streaming a small budget increase.
+
+## Shader
+
+- **`ScreenSpaceShadowFix`** - Fixes screen space shadow shimmering and popping near the edges of the screen.
+- **`ImproveShaderCaching`** - Prefetches the active graphics API pipeline cache at startup.
 
 #### _Experimental:_
 
@@ -85,10 +93,14 @@ The options in `BettermentImprovements.ini`, listed in the same order as the fil
 - **`DisableWeaponDegradation`** - Prevents weapons from wearing down over time.
 
 ## Visual
+- **`DisableScreenSpaceShadows`** - Turns off directional screen-space shadow opacity live.
+- **`DisableScreenSpaceReflections`** - Turns off screen-space reflections on water live.
 - **`DisableVignette`** - Disables vignette from weather and timecycle modifiers.
 - **`DisableBloom`** - Disables bloom from visual settings, weather, and timecycle modifiers.
+- **`DisableFilmGrain`** - Disables film grain from weather and timecycle modifiers. Visual difference is minimal due to visual preservation.
 - **`DisableCompositeDithering`** - Disables blue-noise dithering in the final composite. This may make color banding visible.
 - **`DisableChromaticAberration`** - Disables color fringing from weather and timecycle modifiers.
+- **`ReduceColorCorrection`** - Reduces weather and timecycle color correction. Fully adjustable.
 ___
 - **`RemoveBlackBars`** - Removes black bars during cutscenes and cinematics.
 - **`EnableDLSSAutoExposure`** - Enables automatic exposure with DLSS/DLAA to help reduce visual artifacts.
